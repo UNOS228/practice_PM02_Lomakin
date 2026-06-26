@@ -1,0 +1,6 @@
+﻿[cosmic-ray]
+module = "src.inventory"
+timeout = 10
+exclude = []
+use_coverage = false
+test_command = "pytest tests/test_inventory.py"
